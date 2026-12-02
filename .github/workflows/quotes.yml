@@ -1,0 +1,22 @@
+name: Quotation validation
+on:
+  push:
+    paths:
+      - 'quotes/**'
+      - '.github/workflows/quotes.yml'
+  pull_request:
+    paths:
+      - 'quotes/**'
+      - '.github/workflows/quotes.yml'
+permissions:
+  contents: read
+jobs:
+  quotations:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test quotes/model.test.mjs
+      - run: node --input-type=module --check < quotes/quotes.js
