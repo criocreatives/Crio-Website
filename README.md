@@ -9,6 +9,7 @@ Production static website for [criocreatives.com](https://criocreatives.com/), p
 - `/tools/` — free browser tools and their individual pages
 - `/privacy/` and `/terms/` — legal pages
 - `/thanks/` — non-indexed form-confirmation page
+- `/quotes/` — non-indexed data-driven client quotations; see [quotation workflow](quotes/README.md)
 - `/payment-details/` — non-indexed protected-content interface (not suitable for storing secrets in a public repository)
 
 ## SEO publishing checklist

@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://criocreatives.com"
-EXCLUDED = {"404.html", "thanks/index.html", "payment-details/index.html"}
+EXCLUDED = {"404.html", "thanks/index.html", "payment-details/index.html", "quotes/index.html"}
 LEGACY_TOOL_REDIRECTS = {"tools/converter/index.html", "tools/compressor/index.html", "tools/resizer/index.html"}
 STRUCTURED = {"index.html", "tools/index.html", "visual-atlas/index.html",
               "tools/image/index.html", "tools/watermarker/index.html",

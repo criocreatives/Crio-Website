@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "id": "example",
+  "reference": "DEMO-001",
+  "client": "Sample client",
+  "project": "Interior visualization",
+  "date": "2026-12-02",
+  "currency": "JMD",
+  "overview": "Illustrative quotation for a residential interior. Prices and deliverables are examples only.",
+  "scope": [
+    "Review project references and existing measurements",
+    "Prepare a presentation-ready 3D model"
+  ],
+  "packages": [
+    {
+      "id": "design",
+      "name": "Design and layout",
+      "price": 8500000,
+      "scope": [
+        "Spatial design and material direction"
+      ],
+      "deliverables": [
+        "4 rendered views"
+      ],
+      "revisions": 1,
+      "timeline": "7 business days"
+    },
+    {
+      "id": "full",
+      "name": "Full visualization",
+      "price": 11500000,
+      "scope": [
+        "Detailed design development and material selection"
+      ],
+      "deliverables": [
+        "8 rendered views"
+      ],
+      "revisions": 2,
+      "timeline": "10 business days"
+    }
+  ],
+  "defaultPackage": "full",
+  "extras": [
+    {
+      "id": "video",
+      "name": "Video walkthrough",
+      "price": 3500000,
+      "packages": [
+        "full"
+      ]
+    },
+    {
+      "id": "view",
+      "name": "Additional rendered view",
+      "price": 750000
+    }
+  ],
+  "depositPercent": 50,
+  "notes": [
+    "Delivery periods for optional services are confirmed separately."
+  ],
+  "terms": [
+    "Illustrative quotation only. No services or prices are offered by this example."
+  ]
+}

@@ -1,0 +1,53 @@
+/* Quotation layout; inherits the production site typography, palette and buttons. */
+.quotes-body{min-height:100vh;display:flex;flex-direction:column}
+.quotes-page{flex:1;padding-top:155px;padding-bottom:90px;overflow-wrap:anywhere}
+.quote-intro{max-width:950px;padding:35px 0 45px}
+.quote-intro h1{font-size:clamp(42px,6vw,82px);line-height:1;letter-spacing:-.055em;margin:0 0 24px}
+.quote-intro p{max-width:740px;font-size:clamp(16px,1.5vw,20px);line-height:1.65;color:var(--muted);margin:16px 0}
+.quote-meta{display:flex;flex-wrap:wrap;gap:12px 30px;font-size:14px;color:var(--muted);margin:22px 0}
+.quote-meta strong{color:var(--ink);font-weight:600}
+.quote-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(280px,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+.quote-section{border-top:1px solid var(--line);padding:28px 0}
+.quote-section h2,.quote-summary h2{font-size:clamp(24px,2.7vw,34px);letter-spacing:-.035em;margin:0 0 20px}
+.quote-section h3{font-size:17px;margin:20px 0 8px}
+.quote-section p,.quote-section li,.quote-summary p{line-height:1.6;color:var(--muted)}
+.quote-section ul{padding-left:20px;margin:8px 0 15px}
+.quote-section li+li{margin-top:6px}
+.quote-packages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:14px;border:0;padding:0;margin:0;min-width:0}
+.quote-package{position:relative;display:flex;flex-direction:column;gap:10px;padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:14px;cursor:pointer;min-width:0}
+.quote-package:has(input:checked){border-color:var(--red)}
+.quote-package:focus-within{outline:2px solid var(--red);outline-offset:3px}
+.quote-package input,.quote-extra input{accent-color:var(--red);width:19px;height:19px;flex:none;margin:0}
+.quote-choice{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px}
+.quote-price{font-size:clamp(22px,2.4vw,32px);letter-spacing:-.035em;font-weight:700;font-variant-numeric:tabular-nums}
+.quote-package p{margin:0;font-size:14px}
+.quote-package ul{font-size:14px;margin:0}
+.quote-package .quote-list-title{font-size:13px;color:var(--ink);font-weight:700;margin-top:4px}
+.quote-extra{display:flex;align-items:flex-start;gap:12px;padding:17px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.quote-extra span{flex:1;min-width:0}
+.quote-extra small{display:block;color:var(--muted);margin-top:5px;line-height:1.5}
+.quote-extra strong{font-variant-numeric:tabular-nums;text-align:right}
+.quote-summary{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px);position:sticky;top:100px}
+.quote-summary dl{margin:0}
+.quote-row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.quote-row dt{color:var(--muted);min-width:0}
+.quote-row dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.quote-total{padding:24px 0 15px}
+.quote-total span{display:block;color:var(--muted);font-size:14px;margin-bottom:7px}
+.quote-total strong{display:block;font-size:clamp(28px,4vw,45px);letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.quote-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:24px}
+.quote-actions button{border:0;font-family:inherit;cursor:pointer}
+.quote-secondary{font:inherit;font-size:14px;background:transparent;color:var(--ink);text-decoration:underline;text-underline-offset:4px;cursor:pointer;border:0;padding:8px 0}
+.quote-status{font-size:13px;color:var(--muted);min-height:1.5em}
+.quote-media{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin:0 0 32px}
+.quote-media figure{margin:0;min-width:0}
+.quote-media img{width:100%;height:auto;border-radius:14px}
+.quote-media figcaption{font-size:13px;color:var(--muted);margin-top:9px}
+.quote-footer{background:var(--surface);border-top:1px solid var(--line)}
+.quote-footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:30px;color:var(--muted);font-size:12px}
+.quote-footer nav{display:flex;flex-wrap:wrap;gap:18px}
+.quote-footer a:hover{color:var(--ink)}
+.quote-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:900px){.quotes-page{padding-top:112px;padding-bottom:55px}.quote-layout{grid-template-columns:1fr}.quote-summary{position:static}.quote-intro{padding-top:15px}}
+@media(max-width:520px){.quote-footer-inner{align-items:flex-start;flex-direction:column}.quote-extra{flex-wrap:wrap}.quote-extra strong{margin-left:31px}.quote-actions{align-items:flex-start;flex-direction:column}}
+@media print{.quotes-body{background:white;color:black;--ink:#111;--muted:#444;--line:#bbb;--surface:white}.quotes-body .site-header,.quote-footer,.quote-actions,.quote-status{display:none}.quotes-page{width:100%;padding:0}.quote-layout{display:block}.quote-summary{position:static;break-inside:avoid}.quote-package,.quote-section,.quote-media figure{break-inside:avoid}.quote-package:has(input:checked){border:2px solid #111}.quote-package input,.quote-extra input{print-color-adjust:exact}.quote-intro h1{font-size:34px}}
