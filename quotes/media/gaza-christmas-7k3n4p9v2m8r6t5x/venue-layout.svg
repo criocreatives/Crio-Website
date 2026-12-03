@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="layout-title layout-desc"><title id="layout-title">Gaza Christmas preliminary venue layout</title><desc id="layout-desc">Based on the supplied venue layout, with entrance on the right and stage on the left. Includes raised skydeck cabanas, lounge cabanas, artist and sponsor cabanas, two bars, food areas, bathrooms and Christmas tree photo opportunity.</desc><defs><marker id="greenend" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#72a943"/></marker><marker id="redend" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5Z" fill="#c52229"/></marker><marker id="redstart" markerWidth="5" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse"><path d="M0 0 L5 2.5 L0 5Z" fill="#c52229"/></marker></defs><g font-family="Arial,Helvetica,sans-serif"><rect x="0" y="0" width="1280" height="720" fill="#fff" stroke="none" stroke-width="0"/>
+<rect x="120" y="70" width="995" height="500" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<rect x="120" y="212" width="194" height="218" fill="#f8f9fa" stroke="#43698f" stroke-width="1.5"/>
+<path d="M120 212 L60 162 V375 L120 430" fill="none" stroke="#43698f" stroke-width="1.5" />
+<text x="79" y="295" text-anchor="middle" font-size="17" font-weight="500" fill="#c52229" transform="rotate(-90 79 295)">BACKWALL</text>
+<text x="101" y="295" text-anchor="middle" font-size="17" font-weight="500" fill="#c52229" transform="rotate(-90 101 295)">SCREEN</text>
+<path d="M219 255 V385" fill="none" stroke="#43698f" stroke-width="1.5" />
+<text x="235" y="321" text-anchor="middle" font-size="15" font-weight="500" fill="#c52229" transform="rotate(-90 235 321)">DJ SCREEN</text>
+<rect x="314" y="270" width="94" height="70" fill="#f8f9fa" stroke="#43698f" stroke-width="1.5"/>
+<text x="361" y="310" text-anchor="middle" font-size="14" font-weight="500" fill="#c52229" >CATWALK</text>
+<rect x="183" y="97" width="131" height="115" fill="#5895c8" stroke="#43698f" stroke-width="1.5"/>
+<text x="248.5" y="143" text-anchor="middle" font-size="12" font-weight="600" fill="#fff" >ARTIST / SPONSOR</text>
+<text x="248.5" y="159" text-anchor="middle" font-size="12" font-weight="600" fill="#fff" >CABANA 1</text>
+<rect x="183" y="430" width="131" height="115" fill="#5895c8" stroke="#43698f" stroke-width="1.5"/>
+<text x="248.5" y="476" text-anchor="middle" font-size="12" font-weight="600" fill="#fff" >ARTIST / SPONSOR</text>
+<text x="248.5" y="492" text-anchor="middle" font-size="12" font-weight="600" fill="#fff" >CABANA 2</text>
+<rect x="371" y="70" width="92" height="70" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<rect x="371" y="140" width="92" height="54" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<text x="417" y="94" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >SKYDECK</text>
+<text x="417" y="110" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >CABANA 1</text>
+<text x="417" y="161" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >LOUNGE</text>
+<text x="417" y="177" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >CABANA 1</text>
+<rect x="371" y="446" width="92" height="54" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<rect x="371" y="500" width="92" height="70" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<text x="417" y="467" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >LOUNGE</text>
+<text x="417" y="483" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >CABANA 4</text>
+<text x="417" y="526" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >SKYDECK</text>
+<text x="417" y="542" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >CABANA 4</text>
+<rect x="463" y="70" width="92" height="70" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<rect x="463" y="140" width="92" height="54" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<text x="509" y="94" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >SKYDECK</text>
+<text x="509" y="110" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >CABANA 2</text>
+<text x="509" y="161" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >LOUNGE</text>
+<text x="509" y="177" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >CABANA 2</text>
+<rect x="463" y="446" width="92" height="54" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<rect x="463" y="500" width="92" height="70" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<text x="509" y="467" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >LOUNGE</text>
+<text x="509" y="483" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >CABANA 5</text>
+<text x="509" y="526" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >SKYDECK</text>
+<text x="509" y="542" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >CABANA 5</text>
+<rect x="555" y="70" width="92" height="70" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<rect x="555" y="140" width="92" height="54" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<text x="601" y="94" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >SKYDECK</text>
+<text x="601" y="110" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >CABANA 3</text>
+<text x="601" y="161" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >LOUNGE</text>
+<text x="601" y="177" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >CABANA 3</text>
+<rect x="555" y="446" width="92" height="54" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<rect x="555" y="500" width="92" height="70" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<text x="601" y="467" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >LOUNGE</text>
+<text x="601" y="483" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >CABANA 6</text>
+<text x="601" y="526" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >SKYDECK</text>
+<text x="601" y="542" text-anchor="middle" font-size="12" font-weight="500" fill="#c52229" >CABANA 6</text>
+<text x="509" y="59" text-anchor="middle" font-size="25" font-weight="600" fill="#202124" >HENNESSY</text>
+<text x="509" y="590" text-anchor="middle" font-size="25" font-weight="600" fill="#202124" >HENNESSY</text>
+<rect x="694" y="70" width="227" height="91" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<text x="807.5" y="59" text-anchor="middle" font-size="16" font-weight="600" fill="#202124" >WORTHY PARK</text>
+<text x="807.5" y="96" text-anchor="middle" font-size="24" font-weight="600" fill="#202124" >RUM MIX</text>
+<text x="807.5" y="123" text-anchor="middle" font-size="16" font-weight="500" fill="#c52229" >BAR 1</text>
+<text x="807.5" y="143" text-anchor="middle" font-size="12" font-weight="500" fill="#5b6066" >24 ft</text>
+<rect x="694" y="479" width="227" height="91" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<text x="807.5" y="507" text-anchor="middle" font-size="16" font-weight="500" fill="#c52229" >BAR 2</text>
+<text x="807.5" y="527" text-anchor="middle" font-size="12" font-weight="500" fill="#5b6066" >24 ft</text>
+<text x="807.5" y="556" text-anchor="middle" font-size="23" font-weight="600" fill="#202124" >PUREWATER</text>
+<rect x="970" y="70" width="145" height="91" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<text x="1042.5" y="120" text-anchor="middle" font-size="15" font-weight="500" fill="#c52229" >FOOD AREA 1</text>
+<rect x="970" y="479" width="145" height="91" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<text x="1042.5" y="529" text-anchor="middle" font-size="15" font-weight="500" fill="#c52229" >FOOD AREA 2</text>
+<rect x="514" y="570" width="300" height="72" fill="#fff" stroke="#43698f" stroke-width="1.5"/>
+<text x="664" y="617" text-anchor="middle" font-size="16" font-weight="500" fill="#c52229" >BATHROOMS</text>
+<path d="M662 480 V564" fill="none" stroke="#c52229" stroke-width="1.5" marker-start="url(#redstart)" marker-end="url(#redend)"/>
+<rect x="947" y="255" width="24" height="140" fill="#5895c8" stroke="#43698f" stroke-width="1.5"/>
+<path d="M947 255 L977 175 V348 L947 395" fill="none" stroke="#333" stroke-width="1.2" />
+<text x="864" y="285" text-anchor="middle" font-size="15" font-weight="500" fill="#c52229" >PHOTO OP</text>
+<text x="864" y="304" text-anchor="middle" font-size="15" font-weight="500" fill="#c52229" >BACKDROP WITH</text>
+<text x="864" y="323" text-anchor="middle" font-size="15" font-weight="500" fill="#c52229" >CHRISTMAS TREE</text>
+<path d="M993 272 l-15 22 h8 l-19 20 h10 l-24 25 h80 l-24 -25 h10 l-19 -20 h8 Z" fill="#38834a" stroke="#285b36" stroke-width="1.5" />
+<rect x="989" y="339" width="8" height="13" fill="#8d5b37" stroke="none" stroke-width="0"/>
+<path d="M993 263 l3 6 7 1 -5 4 2 7 -7 -4 -7 4 2 -7 -5 -4 7 -1 Z" fill="#f5c65b" stroke="#a77523" stroke-width="0.7" />
+<circle cx="986" cy="293" r="3" fill="#e5bc44"/>
+<circle cx="1003" cy="309" r="3" fill="#d94040"/>
+<circle cx="977" cy="322" r="3" fill="#d94040"/>
+<circle cx="1012" cy="329" r="3" fill="#e5bc44"/>
+<circle cx="993" cy="333" r="3" fill="#d94040"/>
+<circle cx="1019" cy="339" r="3" fill="#e5bc44"/>
+<path d="M1050 235 H1000 V204 H947" fill="none" stroke="#72a943" stroke-width="2" marker-end="url(#greenend)"/>
+<text x="1053" y="221" text-anchor="middle" font-size="12" font-weight="600" fill="#598a35" >WALK AROUND</text>
+<path d="M1050 385 H1000 V414 H929" fill="none" stroke="#72a943" stroke-width="2" marker-end="url(#greenend)"/>
+<text x="1053" y="402" text-anchor="middle" font-size="12" font-weight="600" fill="#598a35" >WALK AROUND</text>
+<path d="M1115 212 H1250" fill="none" stroke="#78a2ca" stroke-width="1" />
+<path d="M1115 252 H1250" fill="none" stroke="#78a2ca" stroke-width="1" />
+<path d="M1115 300 H1250" fill="none" stroke="#78a2ca" stroke-width="1" />
+<path d="M1115 348 H1250" fill="none" stroke="#78a2ca" stroke-width="1" />
+<path d="M1115 400 H1250" fill="none" stroke="#78a2ca" stroke-width="1" />
+<path d="M1115 212 L1147 130 V260 L1115 300 M1115 400 L1147 348 V300" fill="none" stroke="#78a2ca" stroke-width="1" />
+<text x="1190" y="323" text-anchor="middle" font-size="15" font-weight="500" fill="#c52229" >ENTRANCE</text></g></svg>
