@@ -48,6 +48,10 @@
     {
       "id": "bedroom",
       "label": "Master Bedroom"
+    },
+    {
+      "id": "master-closet",
+      "label": "Master Closet"
     }
   ],
   "sections": [
@@ -196,16 +200,20 @@
       "title": "Dining Area.",
       "paragraphs": [
         "06 / Interior renovation",
-        "A dark timber dining table and upholstered chairs create a welcoming space beside large windows and terrace doors."
+        "A glass-topped dining table and cream upholstered chairs sit in a bright room framed by dark timber windows and garden views. Two perspectives show the dining area and its connection to the terrace."
       ],
       "images": [
         {
           "src": "/previews/rhynie-drive/images/dining-overview.webp",
-          "alt": "Dining Area / Overall View"
+          "alt": "Dining room wide view with a glass-topped table, cream upholstered chairs, dark timber-framed garden windows and leafy views"
+        },
+        {
+          "src": "/previews/rhynie-drive/images/dining-angle.webp",
+          "alt": "Angled dining room view across the glass-topped table toward the terrace and garden"
         }
       ],
       "groups": [
-        1
+        2
       ]
     },
     {
@@ -214,7 +222,7 @@
       "title": "Master Bedroom.",
       "paragraphs": [
         "07 / Interior renovation",
-        "A curtained timber canopy bed anchors the master bedroom, complemented by window-side seating, a warm timber media wall and an adjoining walnut walk-in closet."
+        "A curtained timber canopy bed anchors the master bedroom, complemented by window-side seating and a warm timber media wall with TV storage."
       ],
       "images": [
         {
@@ -232,7 +240,23 @@
         {
           "src": "/previews/rhynie-drive/images/master-bedroom-bed-view.webp",
           "alt": "Frontal view of the master bedroom canopy bed with cream drapes and upholstered bench"
-        },
+        }
+      ],
+      "groups": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "master-closet",
+      "kind": "gallery",
+      "title": "Master Closet.",
+      "paragraphs": [
+        "08 / Interior renovation",
+        "A walnut walk-in closet with illuminated shelving, smoked-glass wardrobe doors, full-height mirrors and a central upholstered bench."
+      ],
+      "images": [
         {
           "src": "/previews/rhynie-drive/images/master-bedroom-closet-overview.webp",
           "alt": "Master bedroom walk-in closet, full-length view of warm walnut wardrobes, illuminated shelving and a central upholstered bench"
@@ -248,9 +272,6 @@
       ],
       "groups": [
         1,
-        2,
-        1,
-        1,
         2
       ]
     },
@@ -259,7 +280,7 @@
       "kind": "gallery",
       "title": "Master Bathroom.",
       "paragraphs": [
-        "08 / Interior renovation",
+        "09 / Interior renovation",
         "Botanical wallpaper adds texture to the vanity wall, alongside updated lights above the mirrors, a tiled arch framing the shower entrance, a freestanding bath and a consistent neutral floor tile treatment."
       ],
       "images": [
@@ -281,7 +302,7 @@
       "kind": "gallery",
       "title": "Bedroom 2.",
       "paragraphs": [
-        "09 / Interior renovation",
+        "10 / Interior renovation",
         "Warm timber finishes and neutral textiles define Bedroom 2, with a queen bed, window-side seating, media wall, wardrobe and mirror."
       ],
       "images": [
@@ -303,7 +324,7 @@
       "kind": "gallery",
       "title": "Bedroom 3.",
       "paragraphs": [
-        "10 / Interior renovation",
+        "11 / Interior renovation",
         "Two double beds sit against a tropical botanical feature wall, with walnut furniture, olive-green textiles, a dressing table, a timber media console and a wall-mounted television."
       ],
       "images": [
@@ -339,7 +360,7 @@
       "kind": "gallery",
       "title": "Guestroom.",
       "paragraphs": [
-        "11 / Interior renovation",
+        "12 / Interior renovation",
         "The downstairs guestroom features a bold black-and-white palm mural, two beds dressed in neutral linens with olive-green accents, warm walnut furniture, a dressing table, and a wall-mounted television."
       ],
       "images": [
