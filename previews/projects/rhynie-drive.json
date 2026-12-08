@@ -214,7 +214,7 @@
       "title": "Master Bedroom.",
       "paragraphs": [
         "07 / Interior renovation",
-        "A curtained timber canopy bed anchors the master bedroom, complemented by window-side seating and a warm timber media wall with TV storage."
+        "A curtained timber canopy bed anchors the master bedroom, complemented by window-side seating, a warm timber media wall and an adjoining walnut walk-in closet."
       ],
       "images": [
         {
@@ -232,12 +232,26 @@
         {
           "src": "/previews/rhynie-drive/images/master-bedroom-bed-view.webp",
           "alt": "Frontal view of the master bedroom canopy bed with cream drapes and upholstered bench"
+        },
+        {
+          "src": "/previews/rhynie-drive/images/master-bedroom-closet-overview.webp",
+          "alt": "Master bedroom walk-in closet, full-length view of warm walnut wardrobes, illuminated shelving and a central upholstered bench"
+        },
+        {
+          "src": "/previews/rhynie-drive/images/master-bedroom-closet-angle.webp",
+          "alt": "Master bedroom walk-in closet from an angled perspective, with warm walnut wardrobes, smoked-glass doors and a full-height mirror"
+        },
+        {
+          "src": "/previews/rhynie-drive/images/master-bedroom-closet-symmetrical.webp",
+          "alt": "Master bedroom walk-in closet, symmetrical view of walnut wardrobes, smoked-glass doors, full-length mirrors and an upholstered bench"
         }
       ],
       "groups": [
         1,
         2,
-        1
+        1,
+        1,
+        2
       ]
     },
     {
