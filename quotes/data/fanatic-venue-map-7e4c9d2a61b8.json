@@ -5,17 +5,17 @@
   "project": "Fanatic Event Venue Layout",
   "date": "2026-12-08",
   "currency": "JMD",
-  "overview": "Quotation for an event venue layout based on the supplied Fanatic venue map.",
+  "overview": "Quotation for a 3D event venue flythrough based on the supplied Fanatic venue map.",
   "packages": [
     {
       "id": "venue-layout",
-      "name": "Event venue layout",
+      "name": "3D event venue flythrough",
       "price": 7500000,
       "scope": [
-        "Prepare an event venue layout based on the supplied Fanatic venue map."
+        "Create a 3D event venue flythrough based on the supplied Fanatic venue map."
       ],
       "deliverables": [
-        "Event venue layout presentation."
+        "3D flythrough video (no audio)."
       ]
     }
   ],
