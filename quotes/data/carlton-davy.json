@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "carlton-davy",
+  "reference": "CRIO-20261208-CD",
+  "client": "Carlton Davy",
+  "project": "Sandz & Live Wire | Event visualization",
+  "date": "2026-12-08",
+  "currency": "JMD",
+  "overview": "3D event venue design and visualization for Sandz and Live Wire.",
+  "packages": [
+    {
+      "id": "both-events",
+      "name": "Sandz & Live Wire",
+      "price": 12750000,
+      "description": "Includes a 15% multi-project discount on both event visualizations.",
+      "scope": [
+        "Sandz event visualization: JMD $75,000",
+        "Live Wire event visualization: JMD $75,000",
+        "Subtotal: JMD $150,000",
+        "Multi-project discount (15%): −JMD $22,500"
+      ],
+      "deliverables": [
+        "3D event venue renderings for Sandz",
+        "3D event venue renderings for Live Wire"
+      ]
+    }
+  ],
+  "defaultPackage": "both-events",
+  "extras": [
+    {
+      "id": "sandz-site-plan",
+      "name": "Sandz site plan",
+      "description": "Dimensioned site plan for permit applications and regulatory submissions.",
+      "price": 400000
+    },
+    {
+      "id": "live-wire-site-plan",
+      "name": "Live Wire site plan",
+      "description": "Dimensioned site plan for permit applications and regulatory submissions.",
+      "price": 400000
+    }
+  ],
+  "depositPercent": 30
+}
