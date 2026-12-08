@@ -42,9 +42,10 @@ function render(q){
   const heading=el('h2','Selected quotation'),detail=el('dl'),total=el('div',undefined,'quote-total'),payment=el('dl'),timeline=el('p'),actions=el('div',undefined,'quote-actions'),status=el('p',undefined,'quote-status');
   status.setAttribute('role','status');
   total.setAttribute('aria-live','polite');
-  const copy=Object.assign(el('button','Copy selection','button-link'),{type:'button'});
+  const copy=Object.assign(el('button','Copy selection','quote-secondary'),{type:'button'});
   const print=Object.assign(el('button','Print / save PDF','quote-secondary'),{type:'button'});
-  actions.append(copy,print);summary.append(heading,detail,total,payment,timeline,actions,status);
+  const paymentLink=Object.assign(el('a','Payment details','button-link'),{href:'/payment-details/'});
+  actions.append(paymentLink,copy,print);summary.append(heading,detail,total,payment,timeline,actions,status);
   const row=(parent,name,value)=>parent.append(add(el('div',undefined,'quote-row'),el('dt',name),el('dd',value)));
   function renderExtras(){extrasHost.replaceChildren();const extras=availableExtras(q,chosen);if(!extras.length)return;const s=section(extrasHost,'Optional services');for(const e of extras){const label=el('label',undefined,'quote-extra');const input=Object.assign(el('input'),{type:'checkbox',checked:selected.has(e.id)});input.addEventListener('change',()=>{if(input.checked)selected.add(e.id);else selected.delete(e.id);refresh();});const name=el('span',e.name);if(e.description)name.append(el('small',e.description));label.append(input,name,el('strong','+'+money(e.price)));s.append(label);}}
   function refresh(){const c=calculate(q,chosen,[...selected]);detail.replaceChildren();row(detail,c.package.name,money(c.package.price));for(const e of c.extras)row(detail,e.name,money(e.price));total.replaceChildren(el('span','Total investment'),el('strong',money(c.total)));payment.replaceChildren();if(c.deposit!==null){row(payment,'Deposit ('+q.depositPercent+'%)',money(c.deposit));row(payment,'Remaining balance',money(c.balance));}timeline.textContent=c.package.timeline||q.timeline?'Delivery: '+(c.package.timeline||q.timeline):'';status.textContent='';}
