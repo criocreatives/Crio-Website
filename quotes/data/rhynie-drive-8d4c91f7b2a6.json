@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "rhynie-drive-8d4c91f7b2a6",
+  "reference": "CRIO-20261208-CC",
+  "client": "Chantier Construction",
+  "project": "22B Maffee Drive Villa Renovation",
+  "date": "2026-12-08",
+  "currency": "JMD",
+  "overview": "Additional interior design and architectural visualisation services for the master walk-in closet and upstairs living area, supplementary to the original project scope.",
+  "packages": [
+    {
+      "id": "additional-design",
+      "name": "Additional interior design services",
+      "price": 1560000,
+      "description": "Includes a 45% discount, with the discounted total rounded down to the nearest JMD 100.",
+      "scope": [
+        "Master walk-in closet design and visualisation: JMD $12,500",
+        "Upstairs living room adjustment and entertainment lounge design: JMD $16,000",
+        "Subtotal: JMD $28,500",
+        "Discount (45%): −JMD $12,825",
+        "Rounding adjustment: −JMD $75"
+      ],
+      "deliverables": [
+        "Master walk-in closet design and architectural visualisations",
+        "Revised upstairs living area design and architectural visualisations"
+      ]
+    }
+  ],
+  "defaultPackage": "additional-design"
+}
