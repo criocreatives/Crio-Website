@@ -1,0 +1,252 @@
+{
+  "schema_version": 2,
+  "category": "arch-viz",
+  "slug": "johnnys-place",
+  "title": "Johnny’s Place",
+  "indexable": true,
+  "seo": {
+    "title": "Johnny’s Place | Interior and Exterior Design Concept — Crio Creatives",
+    "description": "Johnny’s Place concept design: entrance tunnel, Appleton Estate lounge, Wray & Nephew indoor bar, connecting area, outdoor courtyard bar and illuminated roadside signage."
+  },
+  "hero": {
+    "src": "/previews/johnnys-place/images/appleton-lounge.jpg",
+    "alt": "Proposed Appleton Estate lounge at Johnny’s Place",
+    "eyebrow": "Concept design / 14 December 2026",
+    "lines": [
+      "Johnny’s Place"
+    ],
+    "description": "Interior and exterior design concept.",
+    "focus": "center center"
+  },
+  "nav": [
+    {
+      "id": "design-direction",
+      "label": "Design direction"
+    },
+    {
+      "id": "entrance",
+      "label": "Entrance"
+    },
+    {
+      "id": "lounge",
+      "label": "Lounge"
+    },
+    {
+      "id": "indoor-bar",
+      "label": "Indoor bar"
+    },
+    {
+      "id": "connecting-area",
+      "label": "Connecting area"
+    },
+    {
+      "id": "courtyard",
+      "label": "Courtyard"
+    },
+    {
+      "id": "signage",
+      "label": "Signage"
+    }
+  ],
+  "sections": [
+    {
+      "id": "design-direction",
+      "kind": "gallery",
+      "title": "Design direction",
+      "paragraphs": [
+        "Matte black, natural timber, corrugated zinc, dark concrete, charcoal carpet, leather, copper and stone.",
+        "Warm ambient light, cyan in the entrance, blue in the lounge and green in the indoor bar.",
+        "Johnny’s Place is the primary brand. Appleton Estate and Wray & Nephew support the venue identity."
+      ],
+      "images": [
+        {
+          "src": "/previews/johnnys-place/images/colour-palette.svg",
+          "alt": "Indicative colour palette: Matte black #141414 — Walls, metal and structure; Charcoal #353535 — Floor and carpet; Warm timber #995B2E — Slats and joinery; Copper #B87333 — Furniture and detailing; Cyan #00C8E8 — Venue identity and tunnel; Red #E62D45 — Venue logo; Appleton blue #00529B — Lounge backlighting; Wray green #00A64F — Bar accents; Wray yellow #F5E300 — Sponsor branding; Warm white #FFD29B — Ambient and task light",
+          "caption": "Indicative palette; confirm final finish and brand colours."
+        },
+        {
+          "src": "/previews/johnnys-place/images/johnnys-original-sign.jpg",
+          "alt": "Original Johnny’s Place sign photograph",
+          "caption": "Johnny’s Place · original sign"
+        },
+        {
+          "src": "/previews/johnnys-place/images/wray-wordmark.png",
+          "alt": "Supplied Wray & Nephew wordmark",
+          "caption": "Wray & Nephew · supplied wordmark"
+        },
+        {
+          "src": "/previews/johnnys-place/images/appleton-wordmark.png",
+          "alt": "Supplied Appleton Estate wordmark",
+          "caption": "Appleton Estate · supplied wordmark",
+          "dark": true
+        },
+        {
+          "src": "/previews/johnnys-place/images/geometric-wall-tile.jpg",
+          "alt": "Original black geometric wall tile sample",
+          "caption": "Geometric wall tile · approximately 12 × 12 in"
+        }
+      ],
+      "groups": [
+        1,
+        2,
+        2
+      ],
+      "note": "Use original logo artwork for fabrication. Concept renderings are illustrative. Confirm dimensions, clearances, safety and installation requirements before fabrication."
+    },
+    {
+      "id": "entrance",
+      "kind": "gallery",
+      "title": "Entrance tunnel",
+      "paragraphs": [
+        "Matte-black walls and ceiling, black corrugated zinc on the right and dark concrete flooring.",
+        "Continuous cyan ceiling LEDs and five illuminated Johnny’s Place event posters along the left wall, set back from the entrance.",
+        "“EAT, DRINK, AND LAUGH.” in illuminated lettering along the right wall."
+      ],
+      "images": [
+        {
+          "src": "/previews/johnnys-place/images/entrance-tunnel.jpg",
+          "alt": "Entrance tunnel — proposed design",
+          "caption": "Proposed design"
+        },
+        {
+          "src": "/previews/johnnys-place/images/entrance-before.jpg",
+          "alt": "Entrance tunnel — existing site view",
+          "caption": "Before · cleaned site view",
+          "reference": true
+        }
+      ],
+      "groups": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "lounge",
+      "kind": "gallery",
+      "title": "Appleton Estate lounge",
+      "paragraphs": [
+        "Black walls and finished ceiling, charcoal carpet, and warm timber slats above the black half-wall. Retain the AC.",
+        "Dark tufted two-seater, two copper-brown leather armchairs, timber coffee table with copper legs, and blue-and-copper accents.",
+        "Black 12 × 12 in geometric tiles, smaller blue-backlit Appleton Estate logo above Johnny’s Place. Warm, moody lighting."
+      ],
+      "images": [
+        {
+          "src": "/previews/johnnys-place/images/appleton-lounge.jpg",
+          "alt": "Appleton Estate lounge — proposed design",
+          "caption": "Proposed design"
+        },
+        {
+          "src": "/previews/johnnys-place/images/lounge-before.jpg",
+          "alt": "Appleton Estate lounge — existing site view",
+          "caption": "Before · cleaned site view",
+          "reference": true
+        }
+      ],
+      "groups": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "indoor-bar",
+      "kind": "gallery",
+      "title": "Indoor Wray & Nephew bar",
+      "paragraphs": [
+        "Black walls, white ceiling, three warm pendant lights, stone worktop and black fluted frontage. Green shelf and counter lighting.",
+        "Extended backbar with double sink, ice maker and two freestanding inward-facing display refrigerators.",
+        "Central TV with Johnny’s Place dominant, smaller Wray & Nephew logo below and two small sponsor signs above the timber shelves."
+      ],
+      "images": [
+        {
+          "src": "/previews/johnnys-place/images/indoor-bar.jpg",
+          "alt": "Indoor Wray & Nephew bar — proposed design",
+          "caption": "Proposed design"
+        },
+        {
+          "src": "/previews/johnnys-place/images/bar-before.jpg",
+          "alt": "Indoor Wray & Nephew bar — existing site view",
+          "caption": "Before · cleaned site view",
+          "reference": true
+        }
+      ],
+      "groups": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "connecting-area",
+      "kind": "gallery",
+      "title": "Connecting area and main hall entrance",
+      "paragraphs": [
+        "Matte-black walls and columns, enclosed overhead opening and retained timber-slat lounge partition.",
+        "Partially open black theatrical curtains and a solid-white feature mural incorporating all three brands.",
+        "Existing hall retained; detailed design is outside this concept scope."
+      ],
+      "images": [
+        {
+          "src": "/previews/johnnys-place/images/connecting-area.jpg",
+          "alt": "Connecting area and main hall entrance — proposed design",
+          "caption": "Proposed design"
+        },
+        {
+          "src": "/previews/johnnys-place/images/connection-before.jpg",
+          "alt": "Connecting area and main hall entrance — existing site view",
+          "caption": "Before · cleaned site view",
+          "reference": true
+        }
+      ],
+      "groups": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "courtyard",
+      "kind": "gallery",
+      "title": "Outdoor courtyard and bar",
+      "paragraphs": [
+        "White walls, black trims and vertical timber cladding across the operable utility grille. Compact ventilated gas-cylinder screen.",
+        "Freestanding black zinc counter, clear bartender aisle, aligned backbar with illuminated bottle shelves and central TV.",
+        "Warm integrated lighting, small illuminated Johnny’s Place gable sign and restrained sponsor branding. Clear access to stairs and gate."
+      ],
+      "images": [
+        {
+          "src": "/previews/johnnys-place/images/outdoor-courtyard.jpg",
+          "alt": "Outdoor courtyard and bar — proposed design",
+          "caption": "Proposed design"
+        },
+        {
+          "src": "/previews/johnnys-place/images/courtyard-before.jpg",
+          "alt": "Outdoor courtyard and bar — existing site view",
+          "caption": "Before · cleaned site view",
+          "reference": true
+        }
+      ],
+      "groups": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "signage",
+      "kind": "gallery",
+      "title": "Roadside signage",
+      "paragraphs": [
+        "Full-colour illuminated Johnny’s Place sign on the existing hanging bracket.",
+        "Smaller illuminated Wray & Nephew sign suspended below, using the supplied green, white and yellow wordmark.",
+        "Retain original logo proportions, lettering and symbols for production."
+      ],
+      "images": [
+        {
+          "src": "/previews/johnnys-place/images/roadside-signage.jpg",
+          "alt": "Roadside signage — proposed design",
+          "caption": "Proposed design"
+        }
+      ],
+      "groups": [
+        1
+      ]
+    }
+  ]
+}
