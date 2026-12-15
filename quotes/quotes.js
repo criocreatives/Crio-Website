@@ -20,7 +20,6 @@ function render(q){
   intro.append(meta);
   if(q.validUntil&&new Date().toISOString().slice(0,10)>q.validUntil)intro.append(el('p','This quotation has expired. Contact Crio Creatives to confirm current pricing.'));
   root.replaceChildren(intro);
-  if(q.media?.length){const media=el('div',undefined,'quote-media');for(const m of q.media){const img=Object.assign(el('img'),{src:m.src,alt:m.alt,loading:'lazy',decoding:'async'});media.append(add(el('figure'),img,el('figcaption',m.alt)));}root.append(media);}
   const layout=el('div',undefined,'quote-layout'), left=el('div'), summary=el('aside',undefined,'quote-summary');layout.append(left,summary);root.append(layout);
   if(q.scope?.length||q.deliverables?.length){const s=section(left,'Included in every option');items(s,'Scope of work',q.scope);items(s,'Deliverables',q.deliverables);}
   const packages=section(left,q.packages.length>1?'Compare project options':'Scope and price');
@@ -52,6 +51,7 @@ function render(q){
   copy.addEventListener('click',async()=>{const c=calculate(q,chosen,[...selected]);const value=[q.project,q.reference,'Package: '+c.package.name,...c.extras.map(e=>e.name+': '+money(e.price)),'Total: '+money(c.total),...(c.deposit===null?[]:['Deposit: '+money(c.deposit),'Remaining balance: '+money(c.balance)])].join('\n');try{await navigator.clipboard.writeText(value);status.textContent='Selection copied.';}catch{status.textContent='Copy unavailable. Select the summary text or use Print / save PDF.';}});
   print.addEventListener('click',()=>window.print());
   renderExtras();refresh();
+  if(q.media?.length){const media=el('div',undefined,'quote-media');for(const m of q.media){const img=Object.assign(el('img'),{src:m.src,alt:m.alt,loading:'lazy',decoding:'async'});media.append(add(el('figure'),img,el('figcaption',m.alt)));}root.append(media);}
 }
 async function load(){
   if(id===null)return;
