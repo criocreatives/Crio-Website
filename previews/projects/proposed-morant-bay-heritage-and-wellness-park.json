@@ -21,6 +21,10 @@
   },
   "nav": [
     {
+      "id": "design-direction",
+      "label": "Design direction"
+    },
+    {
       "id": "aerial",
       "label": "Aerial views"
     },
@@ -35,13 +39,18 @@
     {
       "id": "performance",
       "label": "Performance space"
-    },
-    {
-      "id": "design-direction",
-      "label": "Design direction"
     }
   ],
   "sections": [
+    {
+      "id": "design-direction",
+      "kind": "text",
+      "title": "Design direction",
+      "paragraphs": [
+        "The Jamaican giant swallowtail informs the entrance, landscape forms, heritage markers and wayfinding. A continuous jogging loop surrounds an open commons lawn, with shaded seating, tropical planting and a flexible performance space.",
+        "These concept visualizations illustrate the proposed design direction. Final layouts, signage content and construction details remain subject to review."
+      ]
+    },
     {
       "id": "aerial",
       "kind": "gallery",
@@ -111,15 +120,6 @@
       ],
       "groups": [
         1
-      ]
-    },
-    {
-      "id": "design-direction",
-      "kind": "text",
-      "title": "Design direction",
-      "paragraphs": [
-        "The Jamaican giant swallowtail informs the entrance, landscape forms, heritage markers and wayfinding. A continuous jogging loop surrounds an open commons lawn, with shaded seating, tropical planting and a flexible performance space.",
-        "These concept visualizations illustrate the proposed design direction. Final layouts, signage content and construction details remain subject to review."
       ]
     }
   ]
