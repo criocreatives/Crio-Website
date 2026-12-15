@@ -36,5 +36,15 @@
     "Interior design concepts",
     "Material and furnishing selections",
     "3D rendered views"
+  ],
+  "media": [
+    {
+      "src": "/quotes/media/birdsucker-drive-chantier-8f31d6c29b74e05a/selected-spaces.png",
+      "alt": "Selected spaces – quoted area map"
+    },
+    {
+      "src": "/quotes/media/birdsucker-drive-chantier-8f31d6c29b74e05a/interior-outdoor.png",
+      "alt": "Interior and outdoor entertainment – quoted area map"
+    }
   ]
 }
