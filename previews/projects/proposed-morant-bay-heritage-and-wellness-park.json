@@ -1,0 +1,126 @@
+{
+  "schema_version": 2,
+  "category": "arch-viz",
+  "slug": "proposed-morant-bay-heritage-and-wellness-park",
+  "title": "Proposed Morant Bay Heritage and Wellness Park",
+  "indexable": false,
+  "seo": {
+    "title": "Proposed Morant Bay Heritage and Wellness Park | Crio Creatives",
+    "description": "Concept visualizations for the proposed Morant Bay Heritage and Wellness Park at Morant Bay Urban Centre, St. Thomas, Jamaica."
+  },
+  "hero": {
+    "src": "/previews/proposed-morant-bay-heritage-and-wellness-park/images/aerial-plan.webp",
+    "alt": "Top-down concept visualization of the proposed heritage and wellness park",
+    "eyebrow": "",
+    "lines": [
+      "Proposed Morant Bay",
+      "Heritage and Wellness Park"
+    ],
+    "description": "Morant Bay Urban Centre, St. Thomas, Jamaica",
+    "focus": "center center"
+  },
+  "nav": [
+    {
+      "id": "aerial",
+      "label": "Aerial views"
+    },
+    {
+      "id": "heritage",
+      "label": "Heritage and wayfinding"
+    },
+    {
+      "id": "commons",
+      "label": "Commons lawn"
+    },
+    {
+      "id": "performance",
+      "label": "Performance space"
+    },
+    {
+      "id": "design-direction",
+      "label": "Design direction"
+    }
+  ],
+  "sections": [
+    {
+      "id": "aerial",
+      "kind": "gallery",
+      "title": "Aerial views",
+      "images": [
+        {
+          "src": "/previews/proposed-morant-bay-heritage-and-wellness-park/images/aerial-plan.webp",
+          "alt": "Top-down view of the proposed park layout",
+          "caption": "Aerial site plan"
+        },
+        {
+          "src": "/previews/proposed-morant-bay-heritage-and-wellness-park/images/aerial-perspective.webp",
+          "alt": "Oblique aerial perspective of the park and surrounding site",
+          "caption": "Aerial perspective"
+        }
+      ],
+      "groups": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "heritage",
+      "kind": "gallery",
+      "title": "Heritage and wayfinding",
+      "images": [
+        {
+          "src": "/previews/proposed-morant-bay-heritage-and-wellness-park/images/heritage-marker.webp",
+          "alt": "Butterfly-wing interpretive marker with illustrative Paul Bogle panel",
+          "caption": "Heritage marker"
+        },
+        {
+          "src": "/previews/proposed-morant-bay-heritage-and-wellness-park/images/wayfinding.webp",
+          "alt": "Butterfly-inspired wayfinding sign beside the park loop",
+          "caption": "Park wayfinding"
+        }
+      ],
+      "groups": [
+        2
+      ]
+    },
+    {
+      "id": "commons",
+      "kind": "gallery",
+      "title": "Commons lawn",
+      "images": [
+        {
+          "src": "/previews/proposed-morant-bay-heritage-and-wellness-park/images/commons-lawn.webp",
+          "alt": "Eye-level view of the jogging loop and open commons lawn",
+          "caption": "Commons lawn"
+        }
+      ],
+      "groups": [
+        1
+      ]
+    },
+    {
+      "id": "performance",
+      "kind": "gallery",
+      "title": "Performance space",
+      "images": [
+        {
+          "src": "/previews/proposed-morant-bay-heritage-and-wellness-park/images/performance-stage.webp",
+          "alt": "Proposed performance canopy and landscaped stage",
+          "caption": "Performance space"
+        }
+      ],
+      "groups": [
+        1
+      ]
+    },
+    {
+      "id": "design-direction",
+      "kind": "text",
+      "title": "Design direction",
+      "paragraphs": [
+        "The Jamaican giant swallowtail informs the entrance, landscape forms, heritage markers and wayfinding. A continuous jogging loop surrounds an open commons lawn, with shaded seating, tropical planting and a flexible performance space.",
+        "These concept visualizations illustrate the proposed design direction. Final layouts, signage content and construction details remain subject to review."
+      ]
+    }
+  ]
+}
