@@ -25,6 +25,10 @@
       "label": "Design direction"
     },
     {
+      "id": "concept-overview",
+      "label": "Concept overview"
+    },
+    {
       "id": "aerial",
       "label": "Aerial views"
     },
@@ -49,6 +53,50 @@
       "paragraphs": [
         "The Jamaican giant swallowtail informs the entrance, landscape forms, heritage markers and wayfinding. A continuous jogging loop surrounds an open commons lawn, with shaded seating, tropical planting and a flexible performance space.",
         "These concept visualizations illustrate the proposed design direction. Final layouts, signage content and construction details remain subject to review."
+      ]
+    },
+    {
+      "id": "concept-overview",
+      "kind": "gallery",
+      "title": "Concept overview",
+      "images": [
+        {
+          "src": "/previews/proposed-morant-bay-heritage-and-wellness-park/images/concept-overview.webp",
+          "alt": "Labelled artistic sketch of the proposed park, showing KFC, parking, arrival plaza, entrance monument, outdoor lounge, heritage markers, jogging loop, commons lawn, performance space and park wayfinding.",
+          "caption": "Illustrative park layout"
+        }
+      ],
+      "groups": [
+        1
+      ]
+    },
+    {
+      "id": "park-experience",
+      "kind": "text",
+      "title": "Park layout and visitor experience",
+      "paragraphs": [
+        "The park is designed for everyday recreation, cultural discovery and community gatherings. Visitors can come for a morning walk, relax in the shade at lunchtime or return with their families for a weekend performance.",
+        "The Jamaican giant swallowtail, also known as the Homerus swallowtail, gives the park a distinctive identity linked to the parish and its eastern mountain habitat. At the entrance, sweeping planted forms flank a darker pedestrian path to suggest open butterfly wings. The monument sign establishes the park’s identity, while curved seat walls, shade trees, warm concrete, timber, charcoal metal and restrained yellow accents create a welcoming arrival and outdoor lounge.",
+        "A continuous jogging loop connects the park’s features around an open commons lawn. The lawn accommodates informal recreation and community events, with a performance space set to one side so the loop can remain visible and usable during events. Heritage markers and wayfinding signs are positioned beside the route, with reading areas set back from the path."
+      ]
+    },
+    {
+      "id": "heritage-stories",
+      "kind": "text",
+      "title": "The heritage trail",
+      "paragraphs": [
+        "Each Heritage Wing uses a repeatable butterfly-wing frame with replaceable graphic panels. A simplified stepped edge and yellow band form the silhouette. A flat, high-contrast reading surface at a comfortable height presents a short narrative, verified imagery and a small parish map. Each marker explains what happened, where in St. Thomas it happened and where visitors can learn more. Optional recordings can add local voices, while the printed panel remains useful without a phone.",
+        "The proposed stories connect the park to the people, places and traditions of St. Thomas:"
+      ],
+      "items": [
+        "Paul Bogle and Stony Gut: the people who walked to Morant Bay in 1865, their demands and the places connected to the rebellion.",
+        "Robert Lightbourne: public service, enterprise and nation-building, with a proposed contribution from students of Robert Lightbourne High School on the future of St. Thomas. The subject and historical details remain to be confirmed.",
+        "Toni-Ann Singh: her roots in Bath, Miss World 2019 and the parish’s response to her achievement. Student-narrated audio could complement the story.",
+        "Popcaan: his St. Thomas roots and Unruly Fest, with a proposed first-person contribution subject to his participation and approval.",
+        "Kumina: a story told by St. Thomas practitioners, who would guide the selection of appropriate rhythms, recordings and images. Practitioner-led demonstrations or conversations could take place on the lawn.",
+        "Reggae Falls: the history of the Hillside landmark, using archival imagery and local accounts.",
+        "Yallahs River and the Salt Ponds: a map identifying each feature and local accounts of how the landscape has shaped community life.",
+        "The Homerus swallowtail: an entrance marker with a life-size illustration, an explanation of its Jamaican mountain habitat and the link between its wing shape and the park’s design."
       ]
     },
     {
