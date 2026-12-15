@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "id": "birdsucker-drive-chantier-8f31d6c29b74e05a",
+  "reference": "CRIO-20261215-BIRDSUCKER",
+  "client": "Chantier Construction",
+  "project": "The Goffe Residence – Birdsucker Drive",
+  "date": "2026-12-15",
+  "currency": "JMD",
+  "overview": "Interior design and 3D visualization for the proposed three-storey residence. Two alternative scopes are provided for budget and bill of quantities purposes.",
+  "packages": [
+    {
+      "id": "full",
+      "name": "Full residence",
+      "price": 49594700,
+      "description": "485 m² (approximately 5,220.50 sq. ft.) at J$95 per sq. ft., based on the gross architectural floor area.",
+      "scope": [
+        "Ground floor – 192 m²",
+        "First floor – 204 m²",
+        "Second floor (third storey) – 89 m²",
+        "Interior design across all three storeys, including the rear entertainment patio."
+      ],
+      "deliverables": [
+        "Interior design concepts, material and furnishing direction, and 3D rendered views of the agreed spaces."
+      ]
+    },
+    {
+      "id": "selected",
+      "name": "Selected spaces",
+      "price": 13293400,
+      "description": "130 m² (approximately 1,399.31 sq. ft.) at J$95 per sq. ft., based on the labelled room areas.",
+      "scope": [
+        "Living room – 31 m²",
+        "Kitchen – 18 m²",
+        "Third storey: family room (46 m²) and wellness room (12 m²)",
+        "Rear verandah / outdoor entertainment patio – 23 m²"
+      ],
+      "deliverables": [
+        "Interior design concepts, material and furnishing direction, and 3D rendered views of the selected spaces."
+      ],
+      "exclusions": [
+        "Other separately labelled rooms, including dining room and sitting area; open-to-below void; unlabelled roof areas."
+      ]
+    }
+  ],
+  "defaultPackage": "full",
+  "notes": [
+    "The full residence price uses the gross scheduled building area; the selected-spaces price uses the net labelled room areas and excludes the open-to-below void.",
+    "Amounts are rounded to the nearest Jamaican dollar. The two options are alternatives, not cumulative.",
+    "Design fees only; construction, furniture and material purchases are excluded."
+  ]
+}
