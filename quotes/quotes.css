@@ -20,6 +20,8 @@
 .quote-package input,.quote-extra input{accent-color:var(--red);width:19px;height:19px;flex:none;margin:0}
 .quote-choice{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px}
 .quote-price{font-size:clamp(22px,2.4vw,32px);letter-spacing:-.035em;font-weight:700;font-variant-numeric:tabular-nums}
+.quote-package-media{display:grid;justify-items:center;gap:10px;margin-top:auto;padding-top:8px;min-width:0}
+.quote-package-media img{display:block;width:min(100%,240px);height:auto;border-radius:14px;object-fit:contain}
 .quote-package p{margin:0;font-size:14px}
 .quote-package ul{font-size:14px;margin:0}
 .quote-package .quote-list-title{font-size:13px;color:var(--ink);font-weight:700;margin-top:4px}

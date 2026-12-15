@@ -17,7 +17,7 @@ Each package requires id, name, price. Optional: description, scope, deliverable
 All monetary amounts are integers in minor currency units: JMD 85,000 = 8500000. The package price includes any agreed discounts; show adjustments in package descriptions if required. No implicit tax or fees.
 Optional quotation fields: client, overview, scope, deliverables, notes, terms (the latter four are arrays of strings), timeline, validUntil, depositPercent (integer 0–100), defaultPackage, extras, media.
 Each extra has id, name, price, optional description and optional packages (array of compatible package IDs); omission means all packages.
-Each media entry has src (root-relative /quotes/media/ path) and alt. Empty optional sections are omitted. One package renders as a fixed price; multiple packages are mutually exclusive; extras are optional and incompatible choices are cleared when changing package.
+Each media entry has src (root-relative /quotes/media/ path), alt, and an optional package ID. Package-linked images appear inside the matching option card; unassigned images appear below the quotation. Empty optional sections are omitted. One package renders as a fixed price; multiple packages are mutually exclusive; extras are optional and incompatible choices are cleared when changing package.
 The summary recalculates from the current selection, rounds deposits to the nearest minor unit and derives the remaining balance. The selection stays in the browser. Print or copy does not submit or approve the quote. Optional timeline changes must be confirmed separately.
 
 ## Privacy

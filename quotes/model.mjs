@@ -30,7 +30,7 @@ export function validate(q){
     require(e.description===undefined||str(e.description),"Invalid extra description");
     require(e.packages===undefined||(Array.isArray(e.packages)&&e.packages.length>0&&e.packages.every(p=>ids.has(p))),"Invalid extra package restrictions");
   }
-  require(q.media===undefined||(Array.isArray(q.media)&&q.media.every(m=>m&&str(m.alt)&&typeof m.src==="string"&&/^\/quotes\/media\/[a-z0-9][a-z0-9/-]*\.(webp|jpg|jpeg|png|avif|svg)$/i.test(m.src))),"Invalid image path");
+  require(q.media===undefined||(Array.isArray(q.media)&&q.media.every(m=>m&&str(m.alt)&&typeof m.src==="string"&&/^\/quotes\/media\/[a-z0-9][a-z0-9/-]*\.(webp|jpg|jpeg|png|avif|svg)$/i.test(m.src)&&(m.package===undefined||ids.has(m.package)))),"Invalid image path or package association");
   return q;
 }
 

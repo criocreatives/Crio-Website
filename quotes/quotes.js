@@ -8,6 +8,7 @@ function section(parent,title){const s=el('section',undefined,'quote-section');s
 function items(parent,title,values){if(!values?.length)return;if(title)parent.append(el('h3',title));const list=el('ul');values.forEach(v=>list.append(el('li',v)));parent.append(list);}
 function date(value){return new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeZone:'UTC'}).format(new Date(value+'T00:00:00Z'));}
 function error(message){root.replaceChildren(add(el('section',undefined,'quote-intro'),el('h1','Quotation unavailable'),el('p',message),Object.assign(el('a','Contact Crio Creatives','button-link'),{href:'/#contact'})));}
+function mediaImage(m){return Object.assign(el('img'),{src:m.src,alt:m.alt,loading:'lazy',decoding:'async'});}
 function render(q){
   const money=v=>new Intl.NumberFormat('en-JM',{style:'currency',currency:q.currency,currencyDisplay:'code',minimumFractionDigits:0,maximumFractionDigits:2}).format(v/100);
   let chosen=q.defaultPackage||q.packages[0].id;
@@ -34,6 +35,8 @@ function render(q){
     for(const [label,values] of [['Scope of work',p.scope],['Deliverables',p.deliverables],['Exclusions',p.exclusions]])if(values?.length){card.append(el('span',label,'quote-list-title'));items(card,null,values);}
     if(p.revisions!==undefined)card.append(el('p',p.revisions+' revision round'+(p.revisions===1?'':'s')));
     if(p.timeline||q.timeline)card.append(el('p',p.timeline||q.timeline));
+    const maps=(q.media||[]).filter(m=>m.package===p.id);
+    if(maps.length){const gallery=el('span',undefined,'quote-package-media');for(const m of maps)gallery.append(mediaImage(m));card.append(gallery);}
     if(q.packages.length===1){const article=el('article',undefined,'quote-package');article.append(...card.childNodes);choices.append(article);}else choices.append(card);
   }
   if(q.notes?.length)items(section(left,'Project notes'),null,q.notes);
@@ -51,7 +54,8 @@ function render(q){
   copy.addEventListener('click',async()=>{const c=calculate(q,chosen,[...selected]);const value=[q.project,q.reference,'Package: '+c.package.name,...c.extras.map(e=>e.name+': '+money(e.price)),'Total: '+money(c.total),...(c.deposit===null?[]:['Deposit: '+money(c.deposit),'Remaining balance: '+money(c.balance)])].join('\n');try{await navigator.clipboard.writeText(value);status.textContent='Selection copied.';}catch{status.textContent='Copy unavailable. Select the summary text or use Print / save PDF.';}});
   print.addEventListener('click',()=>window.print());
   renderExtras();refresh();
-  if(q.media?.length){const media=el('div',undefined,'quote-media');for(const m of q.media){const img=Object.assign(el('img'),{src:m.src,alt:m.alt,loading:'lazy',decoding:'async'});media.append(add(el('figure'),img,el('figcaption',m.alt)));}root.append(media);}
+  const generalMedia=(q.media||[]).filter(m=>m.package===undefined);
+  if(generalMedia.length){const media=el('div',undefined,'quote-media');for(const m of generalMedia)media.append(add(el('figure'),mediaImage(m),el('figcaption',m.alt)));root.append(media);}
 }
 async function load(){
   if(id===null)return;

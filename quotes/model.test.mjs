@@ -13,3 +13,5 @@ test('minor unit rounding',()=>{const c=calculate({...q,packages:[{id:'x',price:
 test('invalid data rejected',()=>{for(const bad of [{...q,packages:[]},{...q,depositPercent:101},{...q,date:'2026-02-30'},{...q,extras:[{id:'bad',name:'Bad',price:1,packages:['unknown']}]},{...q,packages:[{...q.packages[0],price:1.5}]}])assert.throws(()=>validate(bad));});
 
 test('optional client and vector diagram support',()=>{const quote={...q,client:undefined,media:[{src:'/quotes/media/example/diagram.svg',alt:'Example diagram'}]};assert.equal(validate(quote).client,undefined);assert.throws(()=>validate({...quote,client:''}));});
+
+test('quote media can be associated with a valid package',()=>{const media={src:'/quotes/media/example/diagram.svg',alt:'Example diagram',package:'full'};assert.equal(validate({...q,media:[media]}).media[0].package,'full');assert.throws(()=>validate({...q,media:[{...media,package:'unknown'}]}));});
