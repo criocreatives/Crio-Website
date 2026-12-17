@@ -9,7 +9,7 @@
     "description": "Johnny’s Place concept design: entrance tunnel, Appleton Estate lounge, Wray & Nephew indoor bar, connecting area, outdoor courtyard bar and illuminated roadside signage."
   },
   "hero": {
-    "src": "/previews/johnnys-place/images/appleton-lounge.jpg",
+    "src": "/previews/johnnys-place/images/appleton-lounge.webp",
     "alt": "Proposed Appleton Estate lounge at Johnny’s Place",
     "eyebrow": "Concept design / 14 December 2026",
     "lines": [
@@ -80,7 +80,7 @@
       ],
       "images": [
         {
-          "src": "/previews/johnnys-place/images/appleton-lounge.jpg",
+          "src": "/previews/johnnys-place/images/appleton-lounge.webp",
           "alt": "Appleton Estate lounge — proposed design",
           "caption": "Proposed design"
         }
@@ -120,7 +120,7 @@
       ],
       "images": [
         {
-          "src": "/previews/johnnys-place/images/connecting-area.jpg",
+          "src": "/previews/johnnys-place/images/connecting-area.webp",
           "alt": "Connecting area and main hall entrance — proposed design",
           "caption": "Proposed design"
         }
@@ -140,7 +140,7 @@
       ],
       "images": [
         {
-          "src": "/previews/johnnys-place/images/outdoor-courtyard.jpg",
+          "src": "/previews/johnnys-place/images/outdoor-courtyard.webp",
           "alt": "Outdoor courtyard and bar — proposed design",
           "caption": "Proposed design"
         }
@@ -160,7 +160,7 @@
       ],
       "images": [
         {
-          "src": "/previews/johnnys-place/images/roadside-signage-black.png",
+          "src": "/previews/johnnys-place/images/roadside-signage-black.webp",
           "alt": "Roadside signage — proposed design",
           "caption": "Proposed design"
         }
