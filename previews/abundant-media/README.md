@@ -1,6 +1,6 @@
 # Abundant Media Creative Studios — preview
 
-Static website in the active Crio-Website GitHub Pages repository. The project is isolated at `/previews/abundant-media/`; its CSS, JavaScript, media, metadata and routes are self-contained. No root files or shared infrastructure are required.
+Static website in the active Crio-Website GitHub Pages repository. The project is isolated at `/previews/abundant-media/`; its CSS, JavaScript, media, metadata and routes are self-contained. No root hosting configuration changes are required. The Crio preview directory includes a standard Web Design listing. The approved SEO validator recognises the project’s .preview-noindex opt-in and requires noindex on each HTML route, keeping it outside the public sitemap without changing legacy indexing.
 
 ## Development and deployment
 

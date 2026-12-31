@@ -82,6 +82,17 @@ def main():
             # public/preview indexing decision; legacy project pages retain
             # their original SEO and sitemap behavior.
             parts = Path(rel).parts
+            # A standalone client preview can opt out of the public sitemap
+            # without changing legacy projects' existing indexing decisions.
+            # Require noindex on every HTML file in the opted-out project.
+            private_preview = (len(parts) >= 3
+                               and (ROOT / "previews" / parts[1] / ".preview-noindex").is_file())
+            if private_preview:
+                page = Inspector()
+                page.feed(file.read_text(encoding="utf-8"))
+                if not any("noindex" in text.lower() for text in page.meta.get("robots", [])):
+                    report_failure(failures, rel, "standalone private preview missing noindex")
+                continue
             managed = (len(parts) == 3 and parts[-1] == "index.html"
                        and (ROOT / "previews" / "projects" / (parts[1] + ".json")).is_file())
             if managed:
