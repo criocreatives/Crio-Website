@@ -1,0 +1,4 @@
+# Project-local copy for production handoff. Crawlers use domain-root robots.txt.
+User-agent: *
+Disallow:
+# Preview pages use noindex,nofollow,noarchive meta.
